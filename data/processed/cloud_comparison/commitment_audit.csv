@@ -1,0 +1,12 @@
+commitment_id,document_id,target_page,progress_page,status,notes
+COM_CLOUD_000001,AMZ_SUST_2025,7,,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000002,AMZ_SUST_2025,14,14,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000003,MSFT_DATA_2026,9,,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000004,MSFT_DATA_2026,9,,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000005,MSFT_DATA_2026,10,6,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000006,MSFT_ESR_2026,8,,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000007,MSFT_ESR_2026,24,24,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000008,GOOGL_ENV_2026,74,,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000009,GOOGL_ENV_2026,74,,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000010,GOOGL_ENV_2026,72,94,CONTEXT_CHECK,Target anchor and stated numeric fields found
+COM_CLOUD_000011,GOOGL_ENV_2026,78,78,CONTEXT_CHECK,Target anchor and stated numeric fields found

@@ -1,0 +1,263 @@
+document_id,company,pdf_page,text_characters,text_status,emissions,energy,water,efficiency,commitments,methods_assurance
+AMZ_SUST_2025,Amazon,1,36,text,no,no,no,no,no,no
+AMZ_SUST_2025,Amazon,2,2621,text,yes,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,3,6301,text,yes,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,4,3177,text,yes,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,5,4074,text,yes,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,6,5561,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,7,5440,text,yes,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,8,4950,text,yes,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,9,7165,text,yes,yes,yes,no,no,yes
+AMZ_SUST_2025,Amazon,10,7135,text,yes,yes,yes,yes,no,no
+AMZ_SUST_2025,Amazon,11,8009,text,yes,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,12,6818,text,yes,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,13,6446,text,yes,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,14,5226,text,no,yes,yes,yes,yes,yes
+AMZ_SUST_2025,Amazon,15,5350,text,no,yes,yes,yes,yes,no
+AMZ_SUST_2025,Amazon,16,4998,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,17,4988,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,18,4625,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,19,7424,text,yes,yes,yes,no,no,yes
+AMZ_SUST_2025,Amazon,20,3807,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,21,5146,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,22,3224,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,23,3965,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,24,5228,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,25,6588,text,no,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,26,5761,text,yes,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,27,5145,text,no,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,28,5853,text,no,yes,yes,no,yes,yes
+AMZ_SUST_2025,Amazon,29,4881,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,30,6351,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,31,7012,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,32,6269,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,33,7068,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,34,1682,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,35,6095,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,36,3822,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,37,6686,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,38,5156,text,yes,yes,yes,no,no,yes
+AMZ_SUST_2025,Amazon,39,5073,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,40,6612,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,41,5001,text,no,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,42,6460,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,43,7540,text,yes,yes,yes,no,yes,no
+AMZ_SUST_2025,Amazon,44,6741,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,45,4852,text,no,yes,yes,no,no,no
+AMZ_SUST_2025,Amazon,46,3661,text,yes,yes,no,no,no,yes
+AMZ_SUST_2025,Amazon,47,4865,text,no,no,no,no,yes,yes
+AMZ_SUST_2025,Amazon,48,3754,text,no,no,no,no,yes,yes
+AMZ_SUST_2025,Amazon,49,5626,text,no,no,no,no,yes,yes
+AMZ_SUST_2025,Amazon,50,9462,text,yes,yes,yes,yes,yes,yes
+AMZ_SUST_2025,Amazon,51,2932,text,no,no,no,no,yes,yes
+MSFT_DATA_2026,Microsoft,1,93,text,no,no,no,no,no,no
+MSFT_DATA_2026,Microsoft,2,3621,text,yes,yes,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,3,2958,text,yes,yes,no,no,no,yes
+MSFT_DATA_2026,Microsoft,4,4790,text,yes,yes,no,no,no,yes
+MSFT_DATA_2026,Microsoft,5,1609,text,yes,no,no,no,no,no
+MSFT_DATA_2026,Microsoft,6,3471,text,yes,yes,yes,no,yes,no
+MSFT_DATA_2026,Microsoft,7,4985,text,no,yes,yes,no,no,yes
+MSFT_DATA_2026,Microsoft,8,4458,text,no,no,no,no,yes,yes
+MSFT_DATA_2026,Microsoft,9,5698,text,yes,yes,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,10,5627,text,yes,yes,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,11,3790,text,yes,yes,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,12,5785,text,yes,yes,no,no,no,yes
+MSFT_DATA_2026,Microsoft,13,4078,text,yes,yes,no,no,yes,yes
+MSFT_DATA_2026,Microsoft,14,4399,text,yes,no,no,no,no,yes
+MSFT_DATA_2026,Microsoft,15,3725,text,yes,yes,no,no,no,yes
+MSFT_DATA_2026,Microsoft,16,4019,text,yes,yes,no,no,yes,yes
+MSFT_DATA_2026,Microsoft,17,4421,text,yes,yes,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,18,5013,text,no,no,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,19,3101,text,yes,no,no,no,no,yes
+MSFT_DATA_2026,Microsoft,20,2993,text,yes,yes,no,no,no,yes
+MSFT_DATA_2026,Microsoft,21,3669,text,no,yes,yes,no,no,yes
+MSFT_DATA_2026,Microsoft,22,2003,text,no,no,no,no,no,no
+MSFT_DATA_2026,Microsoft,23,4868,text,no,no,no,no,yes,yes
+MSFT_DATA_2026,Microsoft,24,2480,text,no,yes,yes,no,no,yes
+MSFT_DATA_2026,Microsoft,25,1600,text,no,yes,yes,no,no,no
+MSFT_DATA_2026,Microsoft,26,4822,text,no,yes,yes,no,no,yes
+MSFT_DATA_2026,Microsoft,27,3237,text,yes,yes,yes,no,yes,yes
+MSFT_DATA_2026,Microsoft,28,166,text,no,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,1,112,text,no,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,2,1559,text,no,yes,no,no,yes,yes
+MSFT_ESR_2026,Microsoft,3,219,text,no,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,4,1903,text,no,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,5,2140,text,no,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,6,2907,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,7,3941,text,yes,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,8,2339,text,yes,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,9,3604,text,no,yes,yes,yes,yes,no
+MSFT_ESR_2026,Microsoft,10,2580,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,11,2690,text,no,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,12,279,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,13,1605,text,yes,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,14,1398,text,no,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,15,1443,text,no,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,16,1371,text,yes,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,17,2211,text,yes,yes,no,no,yes,no
+MSFT_ESR_2026,Microsoft,18,3313,text,no,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,19,2118,text,no,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,20,2497,text,yes,no,no,no,yes,no
+MSFT_ESR_2026,Microsoft,21,1957,text,yes,no,no,no,yes,no
+MSFT_ESR_2026,Microsoft,22,2674,text,yes,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,23,2479,text,no,yes,yes,yes,yes,no
+MSFT_ESR_2026,Microsoft,24,3656,text,no,no,yes,yes,yes,no
+MSFT_ESR_2026,Microsoft,25,1572,text,no,no,yes,no,no,yes
+MSFT_ESR_2026,Microsoft,26,3438,text,no,no,no,no,yes,no
+MSFT_ESR_2026,Microsoft,27,3308,text,no,yes,no,yes,no,no
+MSFT_ESR_2026,Microsoft,28,2551,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,29,4258,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,30,2744,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,31,1703,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,32,1992,text,yes,yes,no,no,yes,no
+MSFT_ESR_2026,Microsoft,33,966,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,34,2869,text,no,no,no,no,yes,no
+MSFT_ESR_2026,Microsoft,35,2728,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,36,1867,text,yes,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,37,2727,text,no,no,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,38,3087,text,yes,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,39,2083,text,no,yes,no,no,yes,no
+MSFT_ESR_2026,Microsoft,40,4625,text,no,yes,yes,no,no,no
+MSFT_ESR_2026,Microsoft,41,1310,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,42,254,text,no,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,43,765,text,no,no,yes,no,no,no
+MSFT_ESR_2026,Microsoft,44,2010,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,45,3128,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,46,3975,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,47,1240,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,48,2157,text,no,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,49,2249,text,yes,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,50,3654,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,51,2384,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,52,1395,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,53,2649,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,54,3099,text,yes,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,55,3434,text,yes,yes,no,no,yes,no
+MSFT_ESR_2026,Microsoft,56,1863,text,no,no,yes,no,no,no
+MSFT_ESR_2026,Microsoft,57,3117,text,yes,no,yes,no,no,no
+MSFT_ESR_2026,Microsoft,58,2930,text,no,yes,no,no,no,no
+MSFT_ESR_2026,Microsoft,59,4181,text,no,yes,yes,no,yes,no
+MSFT_ESR_2026,Microsoft,60,1358,text,yes,no,yes,no,no,no
+MSFT_ESR_2026,Microsoft,61,173,text,no,no,no,no,no,no
+MSFT_ESR_2026,Microsoft,62,4072,text,yes,yes,yes,no,yes,yes
+MSFT_ESR_2026,Microsoft,63,6250,text,yes,yes,yes,no,yes,yes
+MSFT_ESR_2026,Microsoft,64,6919,text,yes,yes,yes,yes,yes,no
+MSFT_ESR_2026,Microsoft,65,6322,text,yes,yes,yes,no,no,yes
+MSFT_ESR_2026,Microsoft,66,164,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),1,26,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),2,675,text,yes,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),3,14,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),4,4116,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),5,2733,text,yes,yes,no,yes,yes,no
+GOOGL_ENV_2026,Alphabet (Google),6,3353,text,no,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),7,3934,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),8,2811,text,yes,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),9,3469,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),10,4190,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),11,18,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),12,1241,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),13,2077,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),14,1253,text,yes,yes,no,yes,no,no
+GOOGL_ENV_2026,Alphabet (Google),15,2659,text,yes,yes,no,yes,no,no
+GOOGL_ENV_2026,Alphabet (Google),16,2825,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),17,2017,text,yes,yes,yes,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),18,2657,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),19,3478,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),20,2884,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),21,3822,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),22,3901,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),23,2938,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),24,2323,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),25,3906,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),26,2718,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),27,2642,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),28,1687,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),29,3249,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),30,3929,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),31,3340,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),32,1451,text,yes,no,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),33,3076,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),34,696,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),35,3463,text,no,yes,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),36,2369,text,no,no,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),37,2227,text,no,no,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),38,1101,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),39,3299,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),40,3288,text,no,no,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),41,3436,text,no,no,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),42,2509,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),43,3465,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),44,2411,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),45,1973,text,yes,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),46,1888,text,yes,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),47,2280,text,yes,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),48,2766,text,no,no,yes,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),49,1829,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),50,3428,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),51,2075,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),52,3554,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),53,2769,text,yes,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),54,4148,text,yes,yes,no,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),55,2597,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),56,2001,text,yes,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),57,2264,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),58,1516,text,yes,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),59,2827,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),60,1981,text,no,no,no,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),61,2793,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),62,1977,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),63,2122,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),64,1734,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),65,3312,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),66,3042,text,no,no,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),67,3409,text,no,no,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),68,24,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),69,2039,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),70,5378,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),71,4048,text,yes,yes,no,yes,yes,no
+GOOGL_ENV_2026,Alphabet (Google),72,6382,text,no,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),73,819,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),74,3801,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),75,5662,text,yes,yes,no,yes,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),76,3393,text,yes,no,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),77,3945,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),78,2850,text,no,no,yes,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),79,3392,text,no,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),80,2592,text,no,no,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),81,3061,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),82,4899,text,yes,yes,yes,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),83,6182,text,yes,yes,yes,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),84,7754,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),85,7597,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),86,6535,text,yes,yes,no,yes,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),87,6289,text,no,yes,yes,yes,no,yes
+GOOGL_ENV_2026,Alphabet (Google),88,4361,text,no,yes,yes,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),89,3580,text,yes,yes,yes,yes,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),90,3197,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),91,2357,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),92,1829,text,no,no,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),93,2369,text,no,yes,no,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),94,1935,text,no,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),95,2054,text,no,yes,no,yes,no,no
+GOOGL_ENV_2026,Alphabet (Google),96,1945,text,no,no,yes,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),97,2861,text,no,no,yes,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),98,3396,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),99,2569,text,yes,yes,yes,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),100,2989,text,yes,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),101,3611,text,yes,yes,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),102,6025,text,yes,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),103,6685,text,yes,yes,no,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),104,4535,text,yes,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),105,6637,text,yes,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),106,6478,text,yes,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),107,5720,text,no,yes,no,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),108,5652,text,yes,yes,yes,no,yes,no
+GOOGL_ENV_2026,Alphabet (Google),109,12,text,no,no,no,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),110,5810,text,no,yes,yes,no,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),111,4392,text,no,yes,yes,no,no,no
+GOOGL_ENV_2026,Alphabet (Google),112,11731,text,yes,yes,yes,yes,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),113,12787,text,yes,yes,yes,yes,no,yes
+GOOGL_ENV_2026,Alphabet (Google),114,13775,text,yes,yes,no,no,no,yes
+GOOGL_ENV_2026,Alphabet (Google),115,12625,text,yes,yes,no,yes,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),116,9860,text,yes,yes,yes,yes,yes,yes
+GOOGL_ENV_2026,Alphabet (Google),117,349,text,no,no,no,no,no,no
