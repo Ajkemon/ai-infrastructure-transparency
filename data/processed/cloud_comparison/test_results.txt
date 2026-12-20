@@ -1,12 +1,13 @@
 test_boundaries_and_incomplete_scores (test_cloud_comparison.CloudComparisonTests.test_boundaries_and_incomplete_scores) ... ok
 test_commitment_context_audit (test_cloud_comparison.CloudComparisonTests.test_commitment_context_audit) ... ok
 test_dataset_scope_and_validation (test_cloud_comparison.CloudComparisonTests.test_dataset_scope_and_validation) ... ok
+test_google_electricity_footnote_spacing (test_cloud_comparison.CloudComparisonTests.test_google_electricity_footnote_spacing) ... ok
 test_index_covers_all_source_pages (test_cloud_comparison.CloudComparisonTests.test_index_covers_all_source_pages) ... ok
 test_rejects_bad_conversion_and_foreign_document (test_cloud_comparison.CloudComparisonTests.test_rejects_bad_conversion_and_foreign_document) ... ok
 test_reproducible_builder (test_cloud_comparison.CloudComparisonTests.test_reproducible_builder) ... ok
 test_source_value_audit (test_cloud_comparison.CloudComparisonTests.test_source_value_audit) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 1.627s
+Ran 8 tests in 1.261s
 
 OK

@@ -73,6 +73,16 @@ class CloudComparisonTests(unittest.TestCase):
         self.assertTrue(all(row["status"] == "MATCH" for row in result))
 
     @unittest.skipUnless(importlib.util.find_spec("pypdf"), "pypdf is optional")
+    def test_google_electricity_footnote_spacing(self):
+        from decimal import Decimal
+        from scripts.audit_cloud_evidence import expected
+        row = dict(document_id=build.GOOG, pdf_page="93",
+                   metric_code="electricity_consumption_total", reporting_period_label="FY2025")
+        for label in ("Total electricity consumption214 MWh", "Total electricity consumption 214 MWh"):
+            text = label + " 18,058,300 21,586,400 24,994,000 31,713,900 43,586,600"
+            self.assertEqual(expected(row, {build.GOOG: {93: text}}, {}), Decimal("43586600"))
+
+    @unittest.skipUnless(importlib.util.find_spec("pypdf"), "pypdf is optional")
     def test_commitment_context_audit(self):
         from scripts.audit_cloud_commitments import audit
         result = audit()

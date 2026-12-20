@@ -66,7 +66,7 @@ def expected(row, texts, locations):
         if page == 93:
             anchors = {
                 "total_energy_consumption": r"Total energy consumption\s+MWh",
-                "electricity_consumption_total": r"Total electricity consumption\s+214\s+MWh",
+                "electricity_consumption_total": r"Total electricity consumption(?:\s*214)?\s+MWh",
                 "electricity_consumption_data_centres": r"Data centers\s+MWh",
                 "renewable_electricity_consumption": r"Total electricity procured from renewable\s+sources\s+MWh",
                 "renewable_electricity_share": r"Electricity procured from renewable sources\s+%",
